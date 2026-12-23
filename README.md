@@ -185,15 +185,15 @@ Academic project developed as part of the Software Engineering program at PUC Mi
 <!--START_SECTION:waka-->
 
 ```txt
-From: 21 December 2025 - To: 21 December 2026
+From: 22 December 2025 - To: 22 December 2026
 
-Total Time: 112 hrs 49 mins
+Total Time: 112 hrs 53 mins
 
-HTML              36 hrs 49 mins        ████████░░░░░░░░░░░░░░░░░   32.31 %
-CSS               35 hrs 41 mins        ███████▓░░░░░░░░░░░░░░░░░   31.32 %
-Java              24 hrs 52 mins        █████▒░░░░░░░░░░░░░░░░░░░   21.82 %
-JavaScript        5 hrs 45 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.05 %
-Markdown          5 hrs 38 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   04.95 %
+HTML              36 hrs 54 mins        ████████░░░░░░░░░░░░░░░░░   32.36 %
+CSS               35 hrs 41 mins        ███████▓░░░░░░░░░░░░░░░░░   31.30 %
+Java              24 hrs 52 mins        █████▒░░░░░░░░░░░░░░░░░░░   21.81 %
+JavaScript        5 hrs 45 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.04 %
+Markdown          5 hrs 38 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   04.94 %
 XML               1 hr 20 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.17 %
 ```
 
