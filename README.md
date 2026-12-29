@@ -185,7 +185,7 @@ Academic project developed as part of the Software Engineering program at PUC Mi
 <!--START_SECTION:waka-->
 
 ```txt
-From: 27 December 2025 - To: 27 December 2026
+From: 28 December 2025 - To: 28 December 2026
 
 Total Time: 112 hrs 53 mins
 
