@@ -70,15 +70,19 @@ through code
 
 <h3>Languages</h3>
 
-<img src="https://skillicons.dev/icons?i=python,java,javascript" />
+<img src="https://skillicons.dev/icons?i=python,java,javascript,ts,c,cs" alt="Python, Java, JavaScript, TypeScript, C, C#" />
 
 <h3>Web</h3>
 
-<img src="https://skillicons.dev/icons?i=html,css" />
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite,jquery,spring" alt="HTML, CSS, React, Tailwind CSS, Vite, jQuery, Spring Boot" />
+
+<h3>Databases</h3>
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb" alt="PostgreSQL, MongoDB" />
 
 <h3>Tools & Environment</h3>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,pycharm,docker" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,pycharm,eclipse,docker,maven,linux,vercel&amp;perline=5" alt="Git, GitHub, VS Code, IntelliJ IDEA, PyCharm, Eclipse, Docker, Maven, Linux, Vercel" />
 
 </div>
 
