@@ -38,11 +38,11 @@ I’m a **Software Engineering student at PUC** interested in web development an
 
 </div>
 
+<div align="center">
+
 ## Coding activity
 
 <img src="./profile/top-langs.svg" alt="Most used languages on GitHub" />
-
-<div align="center">
 
 <table>
 <tr>
