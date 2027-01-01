@@ -9,10 +9,12 @@
 
 I’m a **Software Engineering student at PUC** interested in web development and cybersecurity. I work with Java, Python and TypeScript.
 
+<div align="center">
+
 ## Selected projects
 
 | Project | Overview & technologies |
-| :--- | :--- |
+| :---: | :---: |
 | **[LAJE](https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-2-ti2-8243100-aaaegs)**<br>[Live demo ↗](https://laje-qhjz.onrender.com/) | Track Brazilian real estate funds, purchases and sales.<br>`React` `TypeScript` `Tailwind CSS` `RESTHeart` `MongoDB` |
 | **[Portfolio](https://github.com/Evycostzocn/PortfolioProfissional)**<br>[Live demo ↗](https://www.evelyncosta.dev/) | Explore my work through a bilingual VS Code interface.<br>`React` `Vite` `Tailwind CSS` |
 | **[InfinityHUB](https://github.com/Evycostzocn/InfinityHUB)** | Discover games by genre and category.<br>`HTML` `JavaScript` `JSON Server` |
@@ -33,6 +35,8 @@ I’m a **Software Engineering student at PUC** interested in web development an
 
 **Tools & environment**<br>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,pycharm,eclipse,docker,maven,linux,vercel" alt="Git, GitHub, VS Code, IntelliJ IDEA, PyCharm, Eclipse, Docker, Maven, Linux, Vercel" width="444" />
+
+</div>
 
 ## Coding activity
 
