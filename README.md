@@ -51,7 +51,7 @@ I’m a **Software Engineering student at PUC** interested in web development an
 <!--START_SECTION:waka-->
 
 ```txt
-From: 31 December 2025 - To: 31 December 2026
+From: 01 January 2026 - To: 01 January 2027
 
 Total Time: 112 hrs 53 mins
 
